@@ -1,8 +1,10 @@
 
 import { useEffect, useState } from "react";
 import "./App.css";
+
 import RagSearch from "./RagSearch";
 import ReportGenerator from "./ReportGenerator";
+import AdvancedResearch from "./AdvancedResearch";
 
 function App() {
   const [activeSection, setActiveSection] = useState("Dashboard");
@@ -17,7 +19,7 @@ function App() {
 
   const [error, setError] = useState("");
 
-  // Load backend data
+  // Load existing backend data
   useEffect(() => {
     const loadData = async () => {
       try {
@@ -73,12 +75,16 @@ function App() {
 
   const biomarkerList = Array.isArray(biomarkers)
     ? biomarkers
-    : biomarkers?.biomarker_analysis || biomarkers?.categories || biomarkers?.biomarkers || [];
+    : biomarkers?.biomarker_analysis ||
+      biomarkers?.categories ||
+      biomarkers?.biomarkers ||
+      [];
 
   const historyCategories =
     medicalHistory?.medical_history_analysis ||
     medicalHistory?.categories ||
-    medicalHistory?.history || [];
+    medicalHistory?.history ||
+    [];
 
   const historyList = Array.isArray(historyCategories)
     ? historyCategories.map((item) => ({
@@ -116,8 +122,7 @@ function App() {
   const getPercentage = (item) => {
     if (item.percentage !== undefined) return item.percentage;
 
-    const total =
-      biomarkers?.total_records || patientList.length || 1;
+    const total = biomarkers?.total_records || patientList.length || 1;
 
     return Math.round(((item.count || 0) / total) * 100);
   };
@@ -495,7 +500,12 @@ function App() {
     </>
   );
 
-  // Research Reports - NEW REPORT GENERATOR
+  // Advanced Research Modules
+  const renderAdvancedResearch = () => (
+    <AdvancedResearch />
+  );
+
+  // Existing Research Reports
   const renderReports = () => (
     <section className="panel">
       <ReportGenerator />
@@ -510,6 +520,7 @@ function App() {
     "Medical History": renderMedicalHistory,
     "Dosage Intelligence": renderDosage,
     "AI Safety Intelligence": renderAISafety,
+    "Advanced Research Modules": renderAdvancedResearch,
     Reports: renderReports
   };
 
@@ -517,8 +528,6 @@ function App() {
 
   return (
     <div className="app-container">
-
-      {/* Sidebar */}
       <aside className="sidebar">
         <div className="brand">
           <h2>mRNA Intelligence</h2>
@@ -546,9 +555,7 @@ function App() {
         </div>
       </aside>
 
-      {/* Main Content */}
       <main className="main-content">
-
         <header className="topbar">
           <h2>{activeSection}</h2>
 
@@ -577,7 +584,6 @@ function App() {
             for clinical diagnosis or treatment decisions.
           </p>
         </footer>
-
       </main>
     </div>
   );

@@ -1,0 +1,32 @@
+{
+    "project_name": "mRNA Vaccine Clinical Intelligence Platform",
+    "report_type": "Educational Research Analysis",
+    "dataset_records": 500,
+    "selected_model": {
+        "model_name": "Logistic Regression",
+        "accuracy": 0.73,
+        "precision": 0.7391,
+        "recall": 0.6939,
+        "f1_score": 0.7158,
+        "roc_auc": 0.7731
+    },
+    "retrieval": {
+        "documents_processed": 2,
+        "chunks_created": 4,
+        "retrieval_tests": 5,
+        "average_latency_ms": 9.624
+    },
+    "key_findings": [
+        "The educational Logistic Regression model achieved a test ROC-AUC of 0.7731.",
+        "Five semantic retrieval tests completed successfully.",
+        "The illustrative self-attention module generated an attention heatmap."
+    ],
+    "limitations": [
+        "The dataset is synthetic educational data.",
+        "Classification metrics do not establish clinical safety.",
+        "Retrieved documents have not been independently verified as clinical or regulatory guidance.",
+        "The attention example uses illustrative numerical data.",
+        "Model outputs must not be used for diagnosis, treatment, vaccine selection, or dosage decisions."
+    ],
+    "educational_disclaimer": "This project is an academic educational prototype only. It is not a medical device or clinical decision-support system. It must not be used to make medical or dosage decisions."
+}

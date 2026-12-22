@@ -16,3 +16,15 @@ dist/
 # Generated files
 *.log
 .DS_Store
+# Local AI database and generated model
+chroma_db/
+models/
+
+# Backup files
+backend/main_backup.py
+frontend/src/App_backup.jsx
+frontend/src/App_css_backup.css
+
+# Local research data and course documents
+data/patient_records.csv
+documents/Moderna_mRNA_Safety_Guidelines.docx
