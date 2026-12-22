@@ -1,0 +1,6 @@
+
+product_name,manufacturer,country,regulatory_authority,reference_type,official_source
+Comirnaty,Pfizer-BioNTech,United States,FDA,Product prescribing information,https://www.fda.gov/vaccines-blood-biologics
+Spikevax,Moderna,United States,FDA,Product prescribing information,https://www.fda.gov/vaccines-blood-biologics
+Comirnaty,Pfizer-BioNTech,European Union,EMA,Product information,https://www.ema.europa.eu/en/medicines
+Spikevax,Moderna,European Union,EMA,Product information,https://www.ema.europa.eu/en/medicines

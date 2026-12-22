@@ -1,0 +1,12 @@
+
+record_id,age_group,vaccine_platform,dose_number,prior_reaction,medical_history,biomarker_category,research_observation
+P001,18-29,mRNA,1,None,None,Inflammatory,No notable observation
+P002,30-39,mRNA,2,Mild fever,None,Immune response,Temporary reported reaction
+P003,40-49,mRNA,1,Headache,Asthma,Inflammatory,Research observation recorded
+P004,50-59,mRNA,2,None,Diabetes,Metabolic,No notable observation
+P005,18-29,mRNA,2,Fatigue,None,Immune response,Temporary reported reaction
+P006,60-69,mRNA,1,Mild fever,Hypertension,Inflammatory,Research observation recorded
+P007,30-39,mRNA,1,None,None,Immune response,No notable observation
+P008,40-49,mRNA,2,Headache,Asthma,Metabolic,Research observation recorded
+P009,50-59,mRNA,1,Fatigue,Diabetes,Immune response,Temporary reported reaction
+P010,60-69,mRNA,2,None,Hypertension,Inflammatory,No notable observation
